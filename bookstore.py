@@ -51,7 +51,6 @@ def low_stock():
     rows = db.execute("SELECT name, quantity FROM books WHERE quantity < 5").fetchall()
     for name, quantity in rows:
         print(name, quantity)
-low_stock()
 
 
 def sell_book():
